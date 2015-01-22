@@ -1,8 +1,8 @@
-# Welcome to the AutomationLib wiki!  
+# # Welcome to the AutomationLib wiki!  
 
-This is an Automation Library to support the Selenium Automation.  
+### This is an Automation Library to support the Selenium Automation.  
 
-This is built on Maven, TestNg and Selenium.  
+### This is built on Maven, TestNg and Selenium.  
 
 Original Maven Base source - Webdriver-testng-archetype-1.1.4.3  
 
@@ -10,7 +10,8 @@ The Test Website used here - http://ajad.zapto.org/HeloPhp/WebDev/index.php
 
 
 
-Project: AutomationLib Purpose: A general Test automation library to support Selenium automation Uses TestNg, Selenium, Maven. Origin : This is based on the original Maven archetype - webdriver-testng-artchetype-1.1.14.3
+Project: AutomationLib 
+Purpose: A general Test automation library to support Selenium automation Uses TestNg, Selenium, Maven. Origin : This is based on the original Maven archetype - webdriver-testng-artchetype-1.1.14.3
 
 Project Description:
 1. Refer to Maven Pom.xml to know the refereced libraries 
